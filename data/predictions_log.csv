@@ -255,3 +255,7 @@ date,ticker,horizon,label,composite,confidence,resolved,actual_direction,correct
 2026-12-22,SPY,week,Neutral,-0.05951592054400271,0.024,False,,
 2026-12-22,QQQ,day,Neutral,0.11934839512012912,0.09,False,,
 2026-12-22,QQQ,week,Bullish,0.6045396540113125,0.242,False,,
+2026-12-23,SPY,day,Neutral,-0.03438845515593349,0.017,False,,
+2026-12-23,SPY,week,Neutral,-0.02724964426845363,0.014,False,,
+2026-12-23,QQQ,day,Neutral,0.16600030273954522,0.083,False,,
+2026-12-23,QQQ,week,Bullish,0.6160905790070497,0.308,False,,
