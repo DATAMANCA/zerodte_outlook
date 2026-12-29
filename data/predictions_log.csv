@@ -248,9 +248,9 @@ date,ticker,horizon,label,composite,confidence,resolved,actual_direction,correct
 2026-12-18,QQQ,day,Neutral,0.05921287683774698,0.059,True,Up,
 2026-12-18,QQQ,week,Bullish,0.13717781920907643,0.137,True,Down,False
 2026-12-21,SPY,day,Neutral,0.012557864167651235,0.009,True,Up,
-2026-12-21,SPY,week,Bearish,-0.25990210975285055,0.104,False,,
+2026-12-21,SPY,week,Bearish,-0.25990210975285055,0.104,True,Up,False
 2026-12-21,QQQ,day,Bullish,0.20076629252273895,0.151,True,Down,False
-2026-12-21,QQQ,week,Bullish,0.361104278223968,0.144,False,,
+2026-12-21,QQQ,week,Bullish,0.361104278223968,0.144,True,Down,False
 2026-12-22,SPY,day,Neutral,-0.04660470912917537,0.035,True,Down,
 2026-12-22,SPY,week,Neutral,-0.05951592054400271,0.024,False,,
 2026-12-22,QQQ,day,Neutral,0.11934839512012912,0.09,True,Down,
@@ -267,7 +267,11 @@ date,ticker,horizon,label,composite,confidence,resolved,actual_direction,correct
 2026-12-25,SPY,week,Bullish,0.2894169796548322,0.289,False,,
 2026-12-25,QQQ,day,Neutral,0.14033432679463764,0.14,False,,
 2026-12-25,QQQ,week,Bullish,0.6056543727884324,0.606,False,,
-2026-12-28,SPY,day,Neutral,-0.047963465931916416,0.048,False,,
+2026-12-28,SPY,day,Neutral,-0.047963465931916416,0.048,True,Up,
 2026-12-28,SPY,week,Bullish,0.35118537851486914,0.263,False,,
-2026-12-28,QQQ,day,Neutral,0.15538625005328982,0.155,False,,
+2026-12-28,QQQ,day,Neutral,0.15538625005328982,0.155,True,Up,
 2026-12-28,QQQ,week,Bullish,0.6099803885229611,0.457,False,,
+2026-12-29,SPY,day,Neutral,-0.007055816520746598,0.007,False,,
+2026-12-29,SPY,week,Bullish,0.404021460630979,0.303,False,,
+2026-12-29,QQQ,day,Neutral,0.13149446557409786,0.131,False,,
+2026-12-29,QQQ,week,Bullish,0.6251464661953547,0.469,False,,
